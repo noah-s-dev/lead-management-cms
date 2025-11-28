@@ -1,0 +1,15 @@
+# Simple .htaccess for Lead Management CMS
+RewriteEngine On
+
+# Basic security - hide sensitive files
+<Files "*.sql">
+    Deny from all
+</Files>
+
+<Files "*.log">
+    Deny from all
+</Files>
+
+# Allow access to all other files
+# This makes your project accessible at http://localhost/project_name/
+
